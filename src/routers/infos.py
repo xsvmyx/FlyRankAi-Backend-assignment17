@@ -1,12 +1,8 @@
-from fastapi import APIRouter , Depends
-from fastapi.responses import JSONResponse
-from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
+from fastapi import APIRouter, Depends
 
+from src.dependencies import get_current_user
 
 router = APIRouter(tags=["Infos"])
-
-security = HTTPBearer(auto_error=False)
-
 
 
 @router.get("/public/info")
@@ -14,17 +10,10 @@ def public_info():
     return {"message": "Hello Stranger"}
 
 
-
 @router.get("/protected/profile")
-def protected_profile(
-    credentials: HTTPAuthorizationCredentials | None = Depends(security),
-):
-    if credentials is None or not credentials.credentials:
-        return JSONResponse(
-            status_code=401,
-            content={"error": "Access token required"},
-        )
-
-    token = credentials.credentials
-
-    return {"message": "Access token received"}
+def protected_profile(user=Depends(get_current_user)):
+    return {
+        "id": user.id,
+        "email": user.email,
+        "created_at": user.created_at,
+    }
