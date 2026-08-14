@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from src.routers import auth
+from src.routers import auth , infos
 from src.config import SUPABASE_URL, SUPABASE_KEY 
 from src.database import supabase
 
@@ -12,6 +12,7 @@ app = FastAPI(
 
 
 app.include_router(auth.router)
+app.include_router(infos.router)
 
 @app.get("/")
 def read_root():
