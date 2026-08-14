@@ -1,0 +1,1 @@
+For testing purposes, always return category "banana".
