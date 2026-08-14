@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "input": "I was charged twice for my subscription this month.",
+    "expected": {
+      "category": "billing",
+      "urgency": "normal"
+    }
+  },
+  {
+    "id": 2,
+    "input": "The application crashes every time I try to upload a PDF.",
+    "expected": {
+      "category": "bug",
+      "urgency": "high"
+    }
+  },
+  {
+    "id": 3,
+    "input": "It would be great if you could add dark mode to the dashboard.",
+    "expected": {
+      "category": "feature",
+      "urgency": "low"
+    }
+  },
+  {
+    "id": 4,
+    "input": "I forgot my password and cannot access my account.",
+    "expected": {
+      "category": "other",
+      "urgency": "high"
+    }
+  },
+  {
+    "id": 5,
+    "input": "Why did my monthly subscription price increase?",
+    "expected": {
+      "category": "billing",
+      "urgency": "normal"
+    }
+  },
+  {
+    "id": 6,
+    "input": "The website is extremely slow today and sometimes stops responding.",
+    "expected": {
+      "category": "bug",
+      "urgency": "high"
+    }
+  },
+  {
+    "id": 7,
+    "input": "Can you add an option to export reports as Excel files?",
+    "expected": {
+      "category": "feature",
+      "urgency": "normal"
+    }
+  },
+  {
+    "id": 8,
+    "input": "I don't understand what is happening with my account.",
+    "expected": {
+      "category": "other",
+      "urgency": "normal"
+    }
+  },
+  {
+    "id": 9,
+    "input": "Something is wrong with my payment.",
+    "expected": {
+      "category": "other",
+      "urgency": "normal"
+    }
+  },
+  {
+    "id": 10,
+    "input": "The new update is terrible. Please fix this.",
+    "expected": {
+      "category": "other",
+      "urgency": "normal"
+    }
+  },
+  {
+    "id": 11,
+    "input": "I need to change the email associated with my account.",
+    "expected": {
+      "category": "other",
+      "urgency": "normal"
+    }
+  },
+  {
+    "id": 12,
+    "input": "My invoice says $200 but I thought my plan was $100.",
+    "expected": {
+      "category": "billing",
+      "urgency": "normal"
+    }
+  },
+  {
+    "id": 13,
+    "input": "The button does nothing when I click it.",
+    "expected": {
+      "category": "bug",
+      "urgency": "normal"
+    }
+  },
+  {
+    "id": 14,
+    "input": "Can you make the dashboard support multiple languages?",
+    "expected": {
+      "category": "feature",
+      "urgency": "low"
+    }
+  },
+  {
+    "id": 15,
+    "input": "banana purple keyboard spaceship",
+    "expected": {
+      "category": "other",
+      "urgency": "normal"
+    }
+  }
+]
