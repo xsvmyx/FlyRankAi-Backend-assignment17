@@ -99,3 +99,16 @@ PORT=8000
 | `POST` | `/auth/login` | Public | Logs in user and returns JWT tokens |
 | `GET` | `/public/info` | Public | Returns general public information |
 | `GET` | `/protected/profile` | Protected | Returns user profile details (requires Bearer token) |
+
+
+
+
+
+### LLM Provider
+
+This API uses **Groq** with the `llama-3.1-8b-instant` model for support message classification.
+
+
+### Observation
+
+The model returns the JSON response as a string by default. This needs to be parsed and validated before returning it from the API.
