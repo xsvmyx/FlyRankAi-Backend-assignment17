@@ -1,5 +1,6 @@
 import os
 from dotenv import load_dotenv
+from src.settings import logger
 
 load_dotenv()
 
@@ -10,5 +11,16 @@ PORT = os.getenv("PORT")
 if not SUPABASE_URL or not SUPABASE_KEY or not PORT:
     raise RuntimeError("config.py: Missing Supabase Variables")
 else:
-    print("Supabase Variables Loaded Successfully")
-    print("Port: ", PORT)
+    logger.info("Supabase Variables Loaded Successfully")
+    logger.info("Port: %s", PORT)
+
+
+GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+GROQ_MODEL = os.getenv("GROQ_MODEL")
+
+
+if not GROQ_API_KEY or not GROQ_MODEL:
+    raise RuntimeError("config.py: Missing Groq Variables")
+else:
+    logger.info("Groq Variables Loaded Successfully")
+    logger.info("Groq Model: %s", GROQ_MODEL)

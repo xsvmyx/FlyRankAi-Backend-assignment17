@@ -1,7 +1,8 @@
 from fastapi import FastAPI
-from src.routers import auth , infos
+from src.routers import auth , infos , support
 from src.config import SUPABASE_URL, SUPABASE_KEY 
 from src.database import supabase
+from src.llm.client import groq_client
 
 app = FastAPI(
     title="FlyRank API",
@@ -13,6 +14,7 @@ app = FastAPI(
 
 app.include_router(auth.router)
 app.include_router(infos.router)
+app.include_router(support.router)
 
 @app.get("/")
 def read_root():
