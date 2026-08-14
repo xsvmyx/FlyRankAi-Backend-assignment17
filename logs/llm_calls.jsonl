@@ -1,0 +1,2 @@
+{"prompt_version": "support-v1", "model": "llama-3.1-8b-instant", "input_tokens": 366, "output_tokens": 32, "duration_ms": 219.43, "repaired": false}
+{"prompt_version": "support-v1", "model": "llama-3.1-8b-instant", "input_tokens": 366, "output_tokens": 32, "duration_ms": 275.29, "repaired": false}

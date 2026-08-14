@@ -27,3 +27,4 @@ else:
 
 
 LLM_STUB = os.getenv("LLM_STUB", "0") == "1"
+LLM_ENABLED = os.getenv("LLM_ENABLED", "true").lower() == "true"
