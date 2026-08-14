@@ -1,8 +1,8 @@
-# FlyRank Assignment 4
+# FlyRank Assignment 4 + 17 (LLM integration)
 
 ## Project Overview
 
-**FlyRank Assignment 4** is a RESTful backend web service built with **FastAPI** and **Supabase**. It provides user authentication functionality (user registration and login) and routes with token-based access control (public and protected endpoints).
+**FlyRank Assignment ** is a RESTful backend web service built with **FastAPI** and **Supabase**. It provides user authentication functionality (user registration and login) and routes with token-based access control (public and protected endpoints).
 
 This project is designed as a modular backend architecture using Python 3.12, Supabase for authentication and database management, Pydantic for data schema validation, and HTTPX for API requests.
 

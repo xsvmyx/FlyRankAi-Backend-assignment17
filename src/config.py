@@ -24,3 +24,6 @@ if not GROQ_API_KEY or not GROQ_MODEL:
 else:
     logger.info("Groq Variables Loaded Successfully")
     logger.info("Groq Model: %s", GROQ_MODEL)
+
+
+LLM_STUB = os.getenv("LLM_STUB", "0") == "1"
