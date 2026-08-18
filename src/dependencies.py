@@ -1,5 +1,4 @@
-from fastapi import Depends
-from fastapi.responses import JSONResponse
+from fastapi import Depends, HTTPException
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 
 from src.database import supabase
@@ -12,19 +11,26 @@ def get_current_user(
     credentials: HTTPAuthorizationCredentials | None = Depends(security),
 ):
     if credentials is None or not credentials.credentials:
-        return JSONResponse(
+        raise HTTPException(
             status_code=401,
-            content={"error": "Access token required"},
+            detail="Access token required",
         )
 
     token = credentials.credentials
 
     try:
         response = supabase.auth.get_user(token)
+        if response is None or getattr(response, "user", None) is None:
+            raise HTTPException(
+                status_code=401,
+                detail="Invalid access token",
+            )
         return response.user
 
+    except HTTPException:
+        raise
     except Exception:
-        return JSONResponse(
+        raise HTTPException(
             status_code=401,
-            content={"error": "Invalid access token"},
+            detail="Invalid access token",
         )

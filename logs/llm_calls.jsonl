@@ -27,3 +27,9 @@
 {"prompt_version": "support-v1", "model": "llama-3.1-8b-instant", "input_tokens": 370, "output_tokens": 30, "duration_ms": 8281.72, "repaired": false}
 {"prompt_version": "support-v1", "model": "llama-3.1-8b-instant", "input_tokens": 365, "output_tokens": 30, "duration_ms": 4326.19, "repaired": false}
 {"prompt_version": "support-v1", "model": "llama-3.1-8b-instant", "input_tokens": 360, "output_tokens": 30, "duration_ms": 8280.86, "repaired": false}
+{"prompt_version": "support-v1", "model": "openai/gpt-oss-20b", "input_tokens": 406, "output_tokens": 138, "duration_ms": 426.13, "repaired": false}
+{"prompt_version": "support-v1", "model": "openai/gpt-oss-20b", "input_tokens": 408, "output_tokens": 91, "duration_ms": 590.09, "repaired": false}
+{"prompt_version": "support-v1", "model": "openai/gpt-oss-20b", "input_tokens": 410, "output_tokens": 133, "duration_ms": 511.6, "repaired": false}
+{"prompt_version": "support-v1", "model": "openai/gpt-oss-20b", "input_tokens": 410, "output_tokens": 133, "duration_ms": 694.99, "repaired": false}
+{"prompt_version": "support-v1", "model": "openai/gpt-oss-20b", "input_tokens": 402, "output_tokens": 110, "duration_ms": 297.29, "repaired": false}
+{"prompt_version": "support-v1", "model": "openai/gpt-oss-20b", "input_tokens": 401, "output_tokens": 97, "duration_ms": 421.39, "repaired": false}
